@@ -1,0 +1,21 @@
+{
+  "id": "dev",
+  "name": "Development",
+  "values": [
+    {
+      "key": "base_url",
+      "value": "https://jsonplaceholder.typicode.com",
+      "enabled": true
+    },
+    {
+      "key": "postTitle",
+      "value": "Test Post",
+      "enabled": true
+    },
+    {
+      "key": "postBody",
+      "value": "This is a test post content",
+      "enabled": true
+    }
+  ]
+}
